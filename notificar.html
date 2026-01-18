@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Notificar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Notificar Ocorrência</h1>
+
+<img src="logo.png" alt="Logo Prefeitura" class="logo-img">
+</header>
+<nav>
+<a href="index.html">Início</a>
+<a href="cidade.html">Como vai a cidade?</a>
+<a href="gastos.html">Meus gastos</a>
+<a href="notificar.html">Notificar</a>
+<a href="conta.html">Minha conta</a>
+</nav>
+
+<main>
+<div class="card">
+<label>Nome:</label>
+<input type="text" id="nome-notificacao" placeholder="Seu nome completo">
+
+<label>Local da ocorrência:</label>
+<select id="local-ocorrencia">
+<option value="">Selecione...</option>
+<option value="casa">Casa</option>
+<option value="condominio">Condomínio</option>
+<option value="rua">Rua</option>
+<option value="bairro">Bairro</option>
+<option value="estabelecimento">Estabelecimento</option>
+<option value="escola">Escola</option>
+<option value="comercio">Comércio</option>
+<option value="mercado">Mercado</option>
+<option value="orgao">Órgão governamental</option>
+</select>
+
+<label>Descrição:</label>
+<textarea id="descricao-ocorrencia" placeholder="Descreva a ocorrência com detalhes (vazamento, desperdício, etc.)"></textarea>
+
+<button onclick="enviarNotificacao()">Enviar Notificação</button>
+
+<div id="mensagem-notificacao" class="hidden success">
+✅ <strong>Notificação enviada com sucesso!</strong><br>
+Em até 15 minutos iniciaremos o atendimento e em até 2 horas estaremos no local.
+</div>
+</div>
+</main>
+
+<footer>Canal direto com a central de atendimento</footer>
+
+<div class="creditos">
+<p>Criado por <span class="nome-criador">Peterson Costa da Silva</span></p>
+<p class="trabalho">Trabalho Atividade Extensionista I</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

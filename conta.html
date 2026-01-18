@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Minha conta</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Minha Conta</h1>
+
+<img src="logo.png" alt="Logo Prefeitura" class="logo-img">
+</header>
+
+<nav>
+<a href="index.html">Início</a>
+<a href="cidade.html">Como vai a cidade?</a>
+<a href="gastos.html">Meus gastos</a>
+<a href="notificar.html">Notificar</a>
+<a href="conta.html">Minha conta</a>
+</nav>
+
+<main>
+<div class="card">
+<div id="cadastro-form" class="cadastro-form">
+<h2>Criar Conta</h2>
+<p>Complete o cadastro para acessar todos os recursos da plataforma:</p>
+  
+<div class="form-group">
+<label for="nome">Nome Completo:</label>
+<input type="text" id="nome" placeholder="Digite seu nome completo">
+</div>
+
+<div class="form-group">
+<label for="cpf_cnpj">CPF ou CNPJ:</label>
+<input type="text" id="cpf_cnpj" placeholder="Digite CPF ou CNPJ">
+</div>
+
+<div class="form-group">
+<label for="email">E-mail:</label>
+<input type="email" id="email" placeholder="seu@email.com">
+</div>
+
+<div class="form-group">
+<label for="telefone">Telefone:</label>
+<input type="tel" id="telefone" placeholder="(11) 99999-9999">
+</div>
+
+<div class="form-group">
+<label for="tipo_estabelecimento">Tipo de Estabelecimento:</label>
+<select id="tipo_estabelecimento">
+<option value="">Selecione...</option>
+<option value="casa">Casa</option>
+<option value="condominio">Condomínio</option>
+<option value="rua">Rua</option>
+<option value="bairro">Bairro</option>
+<option value="estabelecimento">Estabelecimento</option>
+<option value="escola">Escola/Rede de Ensino</option>
+<option value="comercio">Comércio</option>
+<option value="mercado">Mercado</option>
+<option value="orgao">Órgão Governamental</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="endereco">Endereço Completo:</label>
+<textarea id="endereco" rows="3" placeholder="Rua, número, bairro, cidade..."></textarea>
+</div>
+
+<button onclick="salvarCadastro()" class="btn-block">Salvar Cadastro</button>
+
+<div id="mensagem" class="hidden"></div>
+</div>
+
+<div id="dados-usuario" class="user-data hidden">
+<h2>Seus Dados Cadastrais</h2>
+<p><strong>Nome:</strong> <span id="view-nome"></span></p>
+<p><strong>CPF/CNPJ:</strong> <span id="view-cpf"></span></p>
+<p><strong>E-mail:</strong> <span id="view-email"></span></p>
+<p><strong>Telefone:</strong> <span id="view-telefone"></span></p>
+<p><strong>Tipo de Estabelecimento:</strong> <span id="view-tipo"></span></p>
+<p><strong>Endereço:</strong> <span id="view-endereco"></span></p>
+<button onclick="editarCadastro()" class="btn-block">Editar Dados</button>
+</div>
+</div>
+</main>
+
+<footer>Dados do usuário</footer>
+
+<div class="creditos">
+<p>Criado por <span class="nome-criador">Peterson Costa da Silva</span></p>
+<p class="trabalho">Trabalho Atividade Extensionista I</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
